@@ -1,0 +1,23 @@
+# .gitignore
+
+# Dependency folders
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+
+# Logs and temp files
+*.log
+*.cache
+*.tmp
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
